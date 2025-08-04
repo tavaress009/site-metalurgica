@@ -4,104 +4,137 @@
     <meta charset="UTF-8" />
     <title>Metalúrgica MetalPrime</title>
     <style>
-        body {
+        body{
             font-family: Arial, sans-serif;
             margin: 0;
             padding: 0;
             background-color: #f2f2f2;
         }
-        header {
-            background-color: #303030;
-            color: #fff;
-            text-align: center;
-            padding: 2rem 0;
+        header{
+            background-color:#303030;
+            color:#fff;
+            text-align:center;
+            padding:2rem 0;
         }
-        nav {
-            background-color: #444;
-            text-align: center;
+        nav{
+            background-color:#444;
+            text-align:center;
         }
-        nav a {
-            color: #fff;
-            padding: 15px 20px;
-            text-decoration: none;
-            display: inline-block;
+        nav a{
+            color:#fff;
+            padding:15px 20px;
+            text-decoration:none;
+            display:inline-block;
         }
-        nav a:hover {
-            background-color: #555;
+        nav a:hover{
+            background-color:#555;
         }
-        section {
-            padding: 40px;
+        section{
+            padding:40px;
+            max-width:1000px;
+            margin:auto;
+        }
+        footer{
+            background-color:#303030;
+            color:#fff;
+            text-align:center;
+            padding:1rem 0;
+            margin-top:40px;
+        }
+        /* CARROSSEL */
+        .carousel {
+            position: relative;
             max-width: 1000px;
-            margin: auto;
+            margin: 30px auto;
+            overflow: hidden;
+            border-radius: 8px;
         }
-        footer {
-            background-color: #303030;
-            color: #fff;
-            text-align: center;
-            padding: 1rem 0;
-            margin-top: 40px;
+        .slides {
+            display: flex;
+            width: 300%;
+            animation: slide 12s infinite;
         }
-        .btn {
-            display: inline-block;
-            padding: 10px 20px;
-            background-color: #c0392b;
-            color: #fff;
-            text-decoration: none;
-            border-radius: 4px;
+        .carousel img {
+            width:100%;
         }
-        .btn:hover {
-            background-color: #e74c3c;
+        @keyframes slide {
+            0%   {margin-left: 0;}
+            33%  {margin-left: -100%;}
+            66%  {margin-left: -200%;}
+            100% {margin-left: 0;}
         }
     </style>
 </head>
 <body>
 
-    <header>
-        <h1>Metalúrgica MetalPrime</h1>
-        <p>Excelência em soluções metálicas industriais</p>
-    </header>
+<header>
+    <h1>Metalúrgica MetalPrime</h1>
+    <p>Excelência em soluções metálicas industriais</p>
+</header>
 
-    <nav>
-        <a href="#sobre">Sobre nós</a>
-        <a href="#servicos">Serviços</a>
-        <a href="#contato">Contato</a>
-    </nav>
+<nav>
+    <a href="#sobre">Sobre nós</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#curiosidades">Curiosidades</a>
+    <a href="#pesquisas">Pesquisas</a>
+    <a href="#video">Vídeo</a>
+    <a href="#contato">Contato</a>
+</nav>
 
-    <section id="sobre">
-        <h2>Sobre a MetalPrime</h2>
-        <p>
-            Fundada em 1998, a MetalPrime é referência nacional no desenvolvimento de peças e estruturas metálicas,
-            oferecendo soluções com alta tecnologia, precisão e qualidade para diversos segmentos da indústria.
-        </p>
-        <p>
-            Atuamos com responsabilidade ambiental, inovação constante e profissionais qualificados para atender às
-            necessidades de nossos clientes com eficiência e confiabilidade.
-        </p>
-    </section>
+<section id="sobre">
+    <h2>Sobre a MetalPrime</h2>
+    <p>Fundada em 1998, a MetalPrime é referência nacional no desenvolvimento de peças e estruturas metálicas.</p>
+</section>
 
-    <section id="servicos">
-        <h2>Nossos serviços</h2>
-        <ul>
-            <li>Fabricação de estruturas metálicas</li>
-            <li>Usinagem de precisão</li>
-            <li>Corte, dobra e soldagem</li>
-            <li>Manutenção industrial</li>
-            <li>Projetos sob medida</li>
-        </ul>
-        <a href="#contato" class="btn">Solicite um orçamento</a>
-    </section>
+<!-- CARROSSEL -->
+<div class="carousel">
+    <div class="slides">
+        <img src="https://images.unsplash.com/photo-1603871961903-58d3f79346ae" alt="fábrica metalúrgica">
+        <img src="https://images.unsplash.com/photo-1655724751386-a7727b9922ac" alt="produção">
+        <img src="https://images.unsplash.com/photo-1515091943-9dda4e3b9632" alt="soldagem">
+    </div>
+</div>
 
-    <section id="contato">
-        <h2>Fale conosco</h2>
-        <p>Entre em contato para conhecer nossos serviços ou solicitar um orçamento personalizado.</p>
-        <p><strong>Telefone:</strong> (11) 4002-8922</p>
-        <p><strong>Email:</strong> contato@metalprime.com.br</p>
-        <p><strong>Endereço:</strong> Rua Industrial, 123 — São Paulo/SP</p>
-    </section>
+<section id="servicos">
+    <h2>Nossos serviços</h2>
+    <ul>
+        <li>Fabricação de estruturas metálicas</li>
+        <li>Usinagem de precisão</li>
+        <li>Corte a laser, dobra e soldagem</li>
+        <li>Manutenção industrial</li>
+    </ul>
+</section>
 
-    <footer>
-        <p>&copy; 2024 MetalPrime Metalúrgica — Todos os direitos reservados.</p>
-    </footer>
+<section id="curiosidades">
+    <h2>Curiosidades sobre Metalurgia</h2>
+    <ul>
+        <li>O aço é 100% reciclável e pode ser reaproveitado infinitas vezes.</li>
+        <li>O bronze (cobre + estanho) foi a 1ª liga metálica usada pelo homem.</li>
+        <li>Existem ligas metálicas que “lembram” sua forma original ao serem aquecidas.</li>
+    </ul>
+</section>
+
+<section id="pesquisas">
+    <h2>Pesquisas atuais</h2>
+    <p>Ligas metálicas ultraleves estão sendo desenvolvidas para carros elétricos e foguetes, reduzindo consumo de combustível.</p>
+    <p>Impressão 3D com metal (manufatura aditiva) já é utilizada para produzir válvulas cardíacas, implantes estratégicos e peças aeroespaciais.</p>
+</section>
+
+<section id="video">
+    <h2>Metalurgia na prática (vídeo)</h2>
+    <iframe width="100%" height="420" src="https://www.youtube.com/embed/fu-qx33U_cY" title="Metalurgia" frameborder="0" allowfullscreen></iframe>
+</section>
+
+<section id="contato">
+    <h2>Fale conosco</h2>
+    <p><strong>Telefone:</strong> (11) 4002-8922</p>
+    <p><strong>Email:</strong> contato@metalprime.com.br</p>
+    <p><strong>Endereço:</strong> Rua Industrial, 123 — São Paulo/SP</p>
+</section>
+
+<footer>
+    <p>&copy; 2024 MetalPrime Metalúrgica — Todos os direitos reservados.</p>
+</footer>
 
 </body>
 </html>
